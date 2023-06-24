@@ -1,5 +1,5 @@
 
-If any of these instructions are unclear, create an issue so I can clarify please. 
+If any of these instructions are unclear or wrong, create an issue so I can clarify please. 
 
 ## Windows
 
@@ -11,11 +11,12 @@ After installing WSL, create a user account, then follow the steps for Linux.
 
 ## Linux
 
-### Dependencies:
+#### Dependencies:
 - FFmpeg
 - Python >=3.10
 - Python Development Headers
-- Linux (or WSL)
+
+#### Steps:
 
 1. Install dependencies:
 
@@ -23,13 +24,25 @@ After installing WSL, create a user account, then follow the steps for Linux.
 sudo apt-get python3-dev ffmpeg libavcodec-dev git
 ```
 
-2. Clone or download the repository.
+2. Install program:
+
+```sh
+pip install hydrus_video_deduplicator
+```
+
+---
+
+## Development
+
+Regular users don't need to read further.
+
+1. Clone or download the repository.
 
 ```sh
 git clone https://github.com/appleappleapplenanner/hydrus-video-deduplicator.git
 ```
 
-3. Install with [pip](https://pip.pypa.io)
+2. Install with [pip](https://pip.pypa.io)
 
 ```sh
 cd hydrus-video-deduplicator
@@ -38,9 +51,7 @@ pip install -U .
 
 ---
 
-4. Now if you run `python3 -m hydrus_video_deduplicator` there should be no errors.
-
-See usage page for further instructions.
+3. Now if you run `python3 -m hydrus_video_deduplicator` there should be no errors.
 
 ## macos
 
