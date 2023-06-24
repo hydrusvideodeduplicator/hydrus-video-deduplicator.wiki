@@ -27,7 +27,7 @@ sudo apt-get python3-dev ffmpeg libavcodec-dev git
 2. Install program:
 
 ```sh
-pip install hydrus_video_deduplicator
+pip install hydrusvideodeduplicator
 ```
 
 ---
@@ -51,7 +51,7 @@ pip install -U .
 
 ---
 
-3. Now if you run `python3 -m hydrus_video_deduplicator` there should be no errors.
+3. Now if you run `python3 -m hydrusvideodeduplicator` there should be no errors.
 
 ## macos
 
