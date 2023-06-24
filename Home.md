@@ -1,1 +1,3 @@
-Welcome to the hydrus-video-deduplicator wiki!
+## Table of Contents:
+
+[Installation](https://github.com/appleappleapplenanner/hydrus-video-deduplicator/wiki/Installation)
