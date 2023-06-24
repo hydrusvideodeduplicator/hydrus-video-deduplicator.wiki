@@ -7,7 +7,7 @@
 2. Run and enter your access key as a parameter
 
 ```sh
-python3 -m hydrus_video_deduplicator --api-key="<your key>"
+python3 -m hydrusvideodeduplicator --api-key="<your key>"
 ```
 
 ##### See full list of options with `--help`
