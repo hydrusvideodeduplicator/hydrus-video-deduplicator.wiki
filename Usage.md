@@ -16,4 +16,4 @@ Similar video files should now be marked as duplicates in Hydrus.
 
 You can run the program again when you add more files to find more duplicates.
 
-Hashes are stored in a database file created in `~/.local/share/hydrus_video_deduplicator`
+Hashes are stored in a database created in `~/.local/share/hydrusvideodeduplicator`
