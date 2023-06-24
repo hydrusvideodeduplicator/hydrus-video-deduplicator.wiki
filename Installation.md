@@ -21,7 +21,7 @@ After installing WSL, create a user account, then follow the steps for Linux.
 1. Install dependencies:
 
 ```sh
-sudo apt-get python3-dev ffmpeg libavcodec-dev git
+sudo apt-get install -y python3-dev python3-pip git ffmpeg libavcodec-dev libavfilter-dev
 ```
 
 2. Install program:
@@ -29,6 +29,8 @@ sudo apt-get python3-dev ffmpeg libavcodec-dev git
 ```sh
 pip install hydrusvideodeduplicator
 ```
+
+You should now be good to go. Proceed to [usage.](https://github.com/appleappleapplenanner/hydrus-video-deduplicator/wiki/Usage)
 
 ---
 
