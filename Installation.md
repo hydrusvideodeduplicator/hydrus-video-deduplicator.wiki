@@ -16,13 +16,14 @@ After installing WSL, create a user account, then follow the steps for Linux.
 - Python >=3.10
 - Python Development Headers
 - SQlite3
+- make
 
 #### Steps:
 
 1. Install dependencies:
 
 ```sh
-sudo apt-get install -y python3-dev python3-pip git sqlite3 ffmpeg libavcodec-dev libavfilter-dev
+sudo apt-get install -y python3-dev python3-pip git make sqlite3 ffmpeg libavcodec-dev libavfilter-dev
 ```
 
 2. Install program:
