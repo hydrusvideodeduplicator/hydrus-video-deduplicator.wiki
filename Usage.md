@@ -1,6 +1,6 @@
 ## Usage:
 
-0. Backup your database and files unless you trust a stranger on an anonymous Github alternate account to not ruin your hard work. 
+0. Backup your database and files unless you trust a stranger to not ruin your database.
 
 1. [Enable the Hydrus Client API](https://hydrusnetwork.github.io/hydrus/client_api.html#enabling_the_api) and create an access key with all permissions. 
 
