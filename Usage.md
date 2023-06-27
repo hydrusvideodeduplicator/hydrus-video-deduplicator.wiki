@@ -15,8 +15,14 @@ python3 -m hydrusvideodeduplicator --api-key="<your key>"
 
 ##### See full list of options with `--help`
 
+First, the program will perceptually hash all your video files and store them in a database.
+
+Then, it will search the database for potential duplicates.
+
+Initial hashing takes longer than searching for duplicates. It will likely get slower as it progresses because the API requests are sorted by file size.
+
 Similar video files should now be marked as duplicates in Hydrus.
 
 You can run the program again when you add more files to find more duplicates.
 
-Hashes are stored in a database created in `~/.local/share/hydrusvideodeduplicator`
+Hashes are stored in a database created in `~/.local/share/hydrusvideodeduplicator` to speed up processing.
