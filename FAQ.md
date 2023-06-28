@@ -1,12 +1,18 @@
-### I have a big library. How do I test this on just a few files?
+<### I have a big library. How do I test this on just a few files?
 
 You can use [system predicates](https://hydrusnetwork.github.io/hydrus/developer_api.html#get_files_search_files) and queries to limit your search.
 
 For instance, if you want to run it on 1000 files that are all under 50 MB that are in the archive and only imported an hour ago:
 
-`--query="system:filesize > 10MB" --query="system:limit 1000" --query="system:archive" --query="system:import time < 0 years 0 months 0 days 1 hour"`
+`--query="system:filesize > 10MB" --query="system:limit 1000" --query="system:archive" --query="system:import time < 1 hour"`
 
 Each query will reduce the number of files you process. By default all videos are processed.
+
+<br>
+
+### I want to search my duplicates without hashing new video files
+
+You can either use `--skip-hashing` or use a query limiting when files were imported e.g. `--query="system:import time > 1 day"`
 
 <br>
 
