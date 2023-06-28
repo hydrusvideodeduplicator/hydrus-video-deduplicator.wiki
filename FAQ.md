@@ -15,3 +15,11 @@ You may have not done much with these before, but it's time to get creative.
 This is correct and should only affect searching for files BEFORE you set a new threshold.
 
 Run with the parameter `--clear-search-cache` and then it should compare all videos to each other from the start.
+
+<br>
+
+### Why does everything slow down the longer it runs?
+
+The files are retrieved from Hydrus in increasing file size order. Naturally, this would also affect searching because the database is also ordered.
+
+#### If this is an issue for you and think this should be changed, please create an issue and explain why.
