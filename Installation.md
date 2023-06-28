@@ -34,6 +34,8 @@ pip install hydrusvideodeduplicator
 
 You should now be good to go. Proceed to [usage.](https://github.com/appleappleapplenanner/hydrus-video-deduplicator/wiki/Usage)
 
+<br>
+
 ---
 
 ## Development
@@ -46,11 +48,13 @@ Regular users don't need to read further.
 git clone https://github.com/appleappleapplenanner/hydrus-video-deduplicator.git
 ```
 
-2. Install with [pip](https://pip.pypa.io)
+2. Install local editable package with pip and venv.
 
 ```sh
 cd hydrus-video-deduplicator
-pip install -U .
+python3 -m venv venv
+source venv/bin/activate
+pip install -e .
 ```
 
 ---
