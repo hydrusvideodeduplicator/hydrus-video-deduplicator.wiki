@@ -7,3 +7,11 @@ For instance, if you want to run it on 1000 files that are all under 50 MB that 
 `--query="system:filesize > 10MB" --query="system:limit 1000" --query="system:archive" --query="system:import time < 0 years 0 months 0 days 1 hour"`
 
 You may have not done much with these before, but it's time to get creative.
+
+<br>
+
+### I changed my threshold but I didn't get any new duplicates, even at `--threshold=0`
+
+This is correct and should only affect searching for files BEFORE you set a new threshold.
+
+Run with the parameter `--clear-search-cache` and then it should compare all videos to each other from the start.
