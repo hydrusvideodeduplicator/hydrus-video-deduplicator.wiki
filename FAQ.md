@@ -22,4 +22,12 @@ Run with the parameter `--clear-search-cache` and then it should compare all vid
 
 The files are retrieved from Hydrus in increasing file size order. Naturally, this would also affect searching because the database is also ordered.
 
-#### If this is an issue for you and think this should be changed, please create an issue and explain why.
+##### If this is an issue for you and think this should be changed, please create an issue and explain why.
+
+<br>
+
+### I set the threshold too low and now I have too many potential duplicates
+
+While the perceptual hasher should have very few false-positives, you can reset your potential duplicates in Hydrus
+
+Then, you also have to reset your search cache with `--clear-search-cache`.
