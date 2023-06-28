@@ -6,7 +6,7 @@ For instance, if you want to run it on 1000 files that are all under 50 MB that 
 
 `--query="system:filesize > 10MB" --query="system:limit 1000" --query="system:archive" --query="system:import time < 0 years 0 months 0 days 1 hour"`
 
-Each query will reduce the number of files you process. By default is processes all videos.
+Each query will reduce the number of files you process. By default all videos are processed.
 
 <br>
 
