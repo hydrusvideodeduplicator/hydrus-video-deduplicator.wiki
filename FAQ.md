@@ -1,4 +1,4 @@
-<### I have a big library. How do I test this on just a few files?
+### I have a big library. How do I test this on just a few files?
 
 You can use [system predicates](https://hydrusnetwork.github.io/hydrus/developer_api.html#get_files_search_files) and queries to limit your search.
 
@@ -16,7 +16,7 @@ You can either use `--skip-hashing` or use a query limiting when files were impo
 
 <br>
 
-### I changed my threshold but I didn't get any new duplicates, even at `--threshold=0`
+### I changed my threshold but it didn't find any new duplicates
 
 This is correct and should only affect searching for files BEFORE you set a new threshold.
 
