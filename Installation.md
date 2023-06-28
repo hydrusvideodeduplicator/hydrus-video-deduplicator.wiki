@@ -12,9 +12,9 @@ After installing WSL, create a user account, then follow the steps for Linux.
 ## Linux
 
 #### Dependencies:
-- FFmpeg
 - Python >=3.10
 - Python Development Headers
+- FFmpeg
 - SQlite3
 - make
 
