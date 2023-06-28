@@ -12,7 +12,9 @@ Each query will reduce the number of files you process. By default all videos ar
 
 ### I want to search my duplicates without hashing new video files
 
-You can either use `--skip-hashing` or use a query limiting when files were imported e.g. `--query="system:import time > 1 day"`
+You can either use `--skip-hashing` or use a query limiting when files were imported
+
+- `--query="system:import time > 1 day"`
 
 <br>
 
