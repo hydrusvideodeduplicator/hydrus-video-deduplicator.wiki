@@ -28,6 +28,8 @@ The files are retrieved from Hydrus in increasing file size order. Naturally, th
 
 ### I set the threshold too low and now I have too many potential duplicates
 
-While the perceptual hasher should have very few false-positives, you can reset your potential duplicates in Hydrus
+While the perceptual hasher should have very few false-positives, you can reset your potential duplicates in Hydrus in duplicates processing:
 
-Then, you also have to reset your search cache with `--clear-search-cache`.
+<img src="https://github.com/appleappleapplenanner/hydrus-video-deduplicator/assets/104981058/e858313f-3277-47a7-a0b2-2f5f8ac01273" width="512">
+
+Then, you also have to reset your search cache with `--clear-search-cache`
