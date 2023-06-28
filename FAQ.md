@@ -1,6 +1,6 @@
 ### I have a big library. How do I test this on just a few files?
 
-You can use [system predicates](https://hydrusnetwork.github.io/hydrus/developer_api.html#get_files_search_files) and queries to limit your search.
+You can use [system predicates](https://hydrusnetwork.github.io/hydrus/developer_api.html#get_files_search_files) and [queries](https://hydrusnetwork.github.io/hydrus/getting_started_searching.html) to limit your search.
 
 For instance, if you want to run it on 1000 files that are all under 50 MB that are in the archive and only imported an hour ago:
 
