@@ -5,7 +5,7 @@
 1. [Enable the Hydrus Client API](https://hydrusnetwork.github.io/hydrus/client_api.html#enabling_the_api) and create an access key with all permissions. 
 
     - Make sure you enable `allow non-local connections` in `manage services->client api` if you are using WSL.
-    - https is assumed by default but does not verify TLS cert unless you pass the cert's file path with `--verify-cert`
+    - [⚠️](https://emojipedia.org/warning/) https is assumed by default but does not verify TLS cert unless you pass the cert's file path with `--verify-cert`
 
 2. Run and enter your access key as a parameter
 
