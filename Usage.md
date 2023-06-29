@@ -15,6 +15,12 @@ python3 -m hydrusvideodeduplicator --api-key="<your key>"
 
 ##### See full list of options with `--help`
 
+To update:
+
+```sh
+pip3 install hydrusvideodeduplicator --upgrade
+```
+
 ### Explanation:
 
 First, the program will perceptually hash all your video files and store them in a database.
