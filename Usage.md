@@ -4,6 +4,7 @@
 
 1. [Enable the Hydrus Client API](https://hydrusnetwork.github.io/hydrus/client_api.html#enabling_the_api) and create an access key with all permissions. 
 
+    - The program needs access to your whole video library. Do NOT use blacklist/whitelist filters for the API token.
     - Make sure you enable `allow non-local connections` in `manage services->client api` if you are using WSL.
     - [⚠️](https://emojipedia.org/warning/) https is assumed by default but does not verify TLS cert unless you pass the cert's file path with `--verify-cert`
 
