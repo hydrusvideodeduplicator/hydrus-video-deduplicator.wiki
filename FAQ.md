@@ -6,7 +6,9 @@ For instance, if you want to run it on 1000 files that are all under 50 MB that 
 
 `--query="system:filesize > 10MB" --query="system:limit 1000" --query="system:archive" --query="character:jacob" --query="system:import time < 1 hour"`
 
-Each query will reduce the number of files you process. By default all videos are processed.
+Each query will reduce the number of files you process. By default all videos/animated are processed.
+
+I _highly_ recommend running the program in batches. You won't lose progress if you stop the program, but consider how much you really want to sort through in duplicates processing.
 
 <br>
 
@@ -16,13 +18,27 @@ You can either use `--skip-hashing` or use a query limiting when files were impo
 
 - `--query="system:import time > 1 day"`
 
+Also, you can stop the program at any time with CTRL+C
+
+<br>
+
+### What kind of files does it support?
+
+All video and animated files (gifs, apng) are supported.
+
+But, for some codecs it has to transcode them to H.264 first before hashing due to OpenCV limitations. Currently: only [AV1](https://en.wikipedia.org/wiki/AV1) 😢
+
+Sometimes you will see errors 
+
+If you find an unsupported video codec or a file that is not corrupted that won't hash send me it so I can add it to the list.
+
 <br>
 
 ### I changed my threshold but it didn't find any new duplicates
 
 This is correct and should only affect searching for files BEFORE you set a new threshold.
 
-Run with the parameter `--clear-search-cache` and then it should compare all videos to each other from the start.
+Next run use `--clear-search-cache` and then it should compare all videos to each other from the start.
 
 <br>
 
