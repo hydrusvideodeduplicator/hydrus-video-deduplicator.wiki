@@ -5,7 +5,7 @@ If any of these instructions are unclear or wrong, create an issue so I can clar
 
 Windows is not natively supported so you have to use Windows Subsystem for Linux.
 
-[See how to install WSL Here](https://github.com/MicrosoftDocs/WSL/blob/main/WSL/setup/environment.md#get-started)
+[See how to install WSL Here](https://learn.microsoft.com/en-us/windows/wsl/install)
 
 After installing WSL, create a user account, then follow the steps for Linux.
 
