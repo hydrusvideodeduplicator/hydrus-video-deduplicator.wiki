@@ -6,7 +6,8 @@
 
     - The program needs access to your whole video library. Do NOT use blacklist/whitelist filters for the API token.
     - Make sure you enable `allow non-local connections` in `manage services->client api` if you are using WSL.
-    - [⚠️](https://emojipedia.org/warning/) https is assumed by default but does not verify TLS cert unless you pass the cert's file path with `--verify-cert`
+    - HTTPS is default for the client API URL. Change `--api-url` if you need HTTP.
+        - [⚠️](https://emojipedia.org/warning/) SSL cert is NOT verified by default unless you pass the cert's file path with `--verify-cert`
 
 2. Run and enter your access key as a parameter
 
