@@ -11,6 +11,8 @@ After installing WSL, create a user account, then follow the steps for Linux.
 
 ## Linux
 
+Steps are written for Ubuntu, but the program will work on other distros if you install all the dependencies.
+
 #### Dependencies:
 - Python >=3.10
 - Python Development Headers
@@ -19,6 +21,12 @@ After installing WSL, create a user account, then follow the steps for Linux.
 - make
 
 #### Steps:
+
+0. Update
+
+```
+sudo apt-get update && sudo apt-get upgrade
+```
 
 1. Install dependencies:
 
