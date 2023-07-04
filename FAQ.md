@@ -26,11 +26,9 @@ Also, you can stop the program at any time with CTRL+C
 
 All video and animated files (gifs, apng) are supported.
 
-But, for some codecs it has to transcode them to H.264 first before hashing due to OpenCV limitations. Currently: only [AV1](https://en.wikipedia.org/wiki/AV1) 😢
+If you find an unsupported video codec or a file **that is not corrupted** create an issue on GitHub.
 
-Sometimes you will see errors 
-
-If you find an unsupported video codec or a file that is not corrupted that won't hash send me it so I can add it to the list.
+If a bad file crashes the whole program also create an issue. Skipping files is fine, but crashing is not.
 
 <br>
 
