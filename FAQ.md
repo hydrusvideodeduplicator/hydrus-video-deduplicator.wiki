@@ -26,7 +26,7 @@ Also, you can stop the program at any time with CTRL+C
 
 All video and animated files (gifs, apng) are supported.
 
-If you find an unsupported video codec or a file **that is not corrupted** create an issue on GitHub.
+If you find a video that fails to perceptually hash **that is not corrupted** create an issue on GitHub.
 
 If a bad file crashes the whole program also create an issue. Skipping files is fine, but crashing is not.
 
