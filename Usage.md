@@ -15,6 +15,10 @@
 python3 -m hydrusvideodeduplicator --api-key="<your key>"
 ```
 
+You can select certain files with queries just like Hydrus e.g. `--query="character:edward"`
+
+See the [FAQ](https://github.com/appleappleapplenanner/hydrus-video-deduplicator/wiki/FAQ) for more information. 
+
 ##### See full list of options with `--help`
 
 To update:
