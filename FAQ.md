@@ -8,7 +8,7 @@ For instance, if you want to run it on 1000 files that are all under 50 MB that 
 
 Each query will reduce the number of files you process. By default all videos/animated are processed.
 
-I _highly_ recommend running the program in batches. You won't lose progress if you stop the program, but consider how much you really want to sort through in duplicates processing.
+I _highly_ recommend running the program in batches. You won't lose progress if you stop the program, but consider how much you really want to sort through in duplicates processing. I also _**HIGHLY**_ recommend not hashing long videos if most of your library is small for performance reasons.
 
 <br>
 
