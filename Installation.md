@@ -51,7 +51,7 @@ Regular users don't need to read further.
 1. Clone or download the repository.
 
 ```sh
-git clone https://github.com/hydrusvideodeduplicactor/hydrus-video-deduplicator.git
+git clone https://github.com/hydrusvideodeduplicator/hydrus-video-deduplicator.git
 ```
 
 2. Install local editable package with pip and venv.
