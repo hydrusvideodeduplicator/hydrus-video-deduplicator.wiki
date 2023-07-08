@@ -38,7 +38,7 @@ sudo apt-get install -y python3-pip git ffmpeg
 pip install hydrusvideodeduplicator
 ```
 
-You should now be good to go. Proceed to [usage.](https://github.com/appleappleapplenanner/hydrus-video-deduplicator/wiki/Usage)
+You should now be good to go. Proceed to [usage.](https://github.com/hydrusvideodeduplicator/hydrus-video-deduplicator/wiki/Usage)
 
 <br>
 
@@ -51,7 +51,7 @@ Regular users don't need to read further.
 1. Clone or download the repository.
 
 ```sh
-git clone https://github.com/appleappleapplenanner/hydrus-video-deduplicator.git
+git clone https://github.com/hydrusvideodeduplicactor/hydrus-video-deduplicator.git
 ```
 
 2. Install local editable package with pip and venv.
