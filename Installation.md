@@ -1,22 +1,20 @@
-
-If any of these instructions are unclear or wrong, create an issue so I can clarify please. 
-
 ## Windows
 #### Dependencies:
-- Python >=3.10
-- FFmpeg
+- [Python](https://www.python.org/downloads/) >=3.10
 
+Run in PowerShell:
 ```Powershell
 python3 -m pip install hydrusvideodeduplicator
 ```
 
+You should now be good to go. Proceed to [usage.](https://github.com/hydrusvideodeduplicator/hydrus-video-deduplicator/wiki/Usage)
+
 ## Linux
 
-Steps are written for Ubuntu, but the program will work on other distros if you install all the dependencies.
+Steps are written for Ubuntu, but it should work on any popular distro.
 
 #### Dependencies:
 - Python >=3.10
-- FFmpeg
 
 #### Steps:
 
@@ -29,7 +27,7 @@ sudo apt-get update && sudo apt-get upgrade
 1. Install dependencies:
 
 ```sh
-sudo apt-get install -y python3-pip git ffmpeg
+sudo apt-get install -y python3-pip
 ```
 
 2. Install program:
@@ -40,9 +38,14 @@ pip install hydrusvideodeduplicator
 
 You should now be good to go. Proceed to [usage.](https://github.com/hydrusvideodeduplicator/hydrus-video-deduplicator/wiki/Usage)
 
+## macos
+
+Same directions as Linux and Windows but using your preferred package manager (brew?).
+
 <br>
 
 ---
+
 
 ## Development
 
@@ -66,7 +69,3 @@ pip install -e .
 ---
 
 3. Now if you run `python3 -m hydrusvideodeduplicator` there should be no errors.
-
-## macos
-
-I don't own a mac so I can't test it, but it should work.
