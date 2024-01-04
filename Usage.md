@@ -6,7 +6,8 @@
 
     - The program needs access to your whole video library. Do NOT use blacklist/whitelist filters for the API token.
     - Make sure you enable `allow non-local connections` in `manage services->client api` if you are using WSL.
-    - **HTTPS is default** for the client API URL. Use `--api-url` if you need HTTP e.g. `python -m hydrusvideodeduplicator --api-url=http://localhost:45869`
+    - **HTTPS is default** for the client API URL. Use `--api-url` if you need HTTP
+        - e.g. `python -m hydrusvideodeduplicator --api-url=http://localhost:45869`
         - [⚠️](https://emojipedia.org/warning/) SSL cert is NOT verified by default unless you pass the cert's file path with `--verify-cert`
 
 2. Run and enter your access key as a parameter
