@@ -38,7 +38,7 @@ First, the program will perceptually hash all your video files and store them in
 Then, it will search the database for potential duplicates.
 
 
-Similar video files should now be marked as duplicates in Hydrus.
+Similar video files should now be marked as potential duplicates in Hydrus.
 
 You can run the program again when you add more files to find more duplicates.
 
