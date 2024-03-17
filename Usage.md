@@ -13,7 +13,7 @@
 2. Run and enter your access key as a parameter
 
 ```sh
-python3 -m hydrusvideodeduplicator --api-key="<your key>"
+python3 -m hydrusvideodeduplicator --api-key="put your Hydrus api key in these quotes here"
 ```
 
 <details>
